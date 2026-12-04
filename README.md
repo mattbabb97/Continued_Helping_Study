@@ -72,6 +72,6 @@ Pairs of capuchins worked together on a loose string barpull apparatus. Once the
 
 ## Contact
 
-For questions about the data or analysis, contact the corresponding author at matthew.h.babb@gmail.com.
+For questions about the data or analysis, contact the corresponding author
 
 
